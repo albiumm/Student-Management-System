@@ -56,9 +56,20 @@ Gjatë zhvillimit janë përdorur:
 - Pull Requests
 - Merge Operations
 
-## Autori
 
-Albi Ngucati
+## Anëtarët e grupit
 
-Universiteti i Prishtinës
+Ky projekt është realizuar në bashkëpunim nga:
+
+- Albi Ngucati
+- Adriatik Lumi
+- Shqipdon Lumi
+
+Universiteti i Prishtinës "Hasan Prishtina"
+
 Fakulteti i Inxhinierisë Elektrike dhe Kompjuterike
+
+Lënda: Veglat Bazë Softuerike
+
+Projekti 4
+
